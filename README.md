@@ -26,5 +26,5 @@ Drug safety and allergy management are critical in hospitals and clinics. This s
 - Provide a GUI for nurses/doctors
 
 ## Author
-Abdelrahman Ahmed  
+Abdelrahman Osman  
 Health Informatics Student
